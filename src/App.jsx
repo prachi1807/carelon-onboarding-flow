@@ -89,7 +89,7 @@ export default function App() {
             <User size={24} />
           </div>
           <h2 className="text-xl font-bold text-slate-900 mb-2">Individual Practitioner</h2>
-          <p className="text-sm text-slate-500 mb-6">Log in with your 10-digit National Provider Identifier (NPI).</p>
+          <p className="text-sm text-slate-500 mb-6">Log in with your 10-digit National Provider Identifier (NPI). Use 1234567890 as dummy.</p>
           <div className="space-y-4">
             <input 
               type="text" 
@@ -113,7 +113,7 @@ export default function App() {
             <Building2 size={24} />
           </div>
           <h2 className="text-xl font-bold text-slate-900 mb-2">Group Practice / Facility</h2>
-          <p className="text-sm text-slate-500 mb-6">Log in with your corporate Tax Identification Number (TIN).</p>
+          <p className="text-sm text-slate-500 mb-6">Log in with your corporate Tax Identification Number (TIN). Use 1234567890 as dummy.</p>
           <div className="space-y-4">
             <input 
               type="text" 
